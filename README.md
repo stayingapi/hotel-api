@@ -8,7 +8,7 @@ Stop wiring up Amadeus, Hotelbeds, and a different gated portal per source. Stay
 
 This repository is a resource hub for the modern **Hotel API**: REST endpoints, working code samples in six languages, and recipes you can copy in under five minutes. It is not a maintained SDK (the official typed client is [`@stayingapi/sdk`](https://stayingapi.com/docs/sdk)) — it is a curated set of examples and references that match the machine contract at [openapi.json](https://api.stayingapi.com/openapi.json). Every response is the same unified schema across Airbnb, Booking.com, Vrbo and Google Hotels, so one integration covers them all.
 
-`99.9% uptime SLA` · `Failed calls cost 0 credits` · `Native MCP for AI agents` · `One unified schema`
+`Public status page` · `Failed calls cost 0 credits` · `Native MCP for AI agents` · `One unified schema`
 
 ---
 
@@ -86,7 +86,7 @@ Yes — that’s the point. Hotels (via Google Hotels and Booking.com) and short
 
 ### How is this different from a Google Hotels SERP scraper like SerpApi or SearchApi?
 
-SERP scrapers return a raw snapshot of the Google Hotels results page that you have to parse and normalize yourself. StayingAPI returns a normalized property with a guest rating on a stated scale, a canonical amenities list, and live price — plus a flagship /v1/price-compare that gives you each OTA’s rate with a computed lowest and median. You get structured data and an SLA, not a page to scrape.
+SERP scrapers return a raw snapshot of the Google Hotels results page that you have to parse and normalize yourself. StayingAPI returns a normalized property with a guest rating on a stated scale, a canonical amenities list, and live price, plus a flagship /v1/price-compare that gives you each OTA’s rate with a computed lowest and median. You get structured data and a public status page, not a page to scrape.
 
 ### How is this different from Amadeus, Hotelbeds, or Expedia Rapid?
 
