@@ -18,7 +18,7 @@ Search live Hotel stays with one HTTPS call — a bearer token, no SDK, no partn
 
 ```bash
 curl -s "https://api.stayingapi.com/v1/search" \
-  -G --data-urlencode "location=Split, HR" \
+  -G --data-urlencode "location=Split, Croatia" \
   --data-urlencode "platforms=booking" \
   --data-urlencode "limit=5" \
   -H "Authorization: Bearer $STAYINGAPI_KEY" \
@@ -38,7 +38,7 @@ The Hotel data surface maps to these REST endpoints — each one HTTPS call, ret
 - **Price compare** — `GET /v1/price-compare` — Cross-OTA price comparison for one property — the flagship endpoint.
 - **Availability** — `GET /v1/availability` — Day-by-day availability for a known listing over a date window.
 - **Listing** — `GET /v1/listing/{platform}/{id}` — Full listing detail — amenities, photos, host, and optional live price.
-- **Reviews** — `GET /v1/reviews` — Normalized, paginated reviews for one listing.
+- **Reviews** — `GET /v1/reviews` — Normalized reviews for one listing.
 - **Account** — `GET /v1/account` — Check your plan, credit balance and rate limit — programmatically.
 
 Full machine contract: [openapi.json](https://api.stayingapi.com/openapi.json). Per-endpoint references: [`endpoints/`](endpoints/).
