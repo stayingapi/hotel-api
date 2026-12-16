@@ -2,6 +2,8 @@
 
 # Hotel API — search, availability & price data in one schema (2026)
 
+StayingAPI is a hotel and vacation rental data API for apps and AI agents.
+
 **[Get a free API key →](https://stayingapi.com/signup)** — free tier, no credit card.
 
 Stop wiring up Amadeus, Hotelbeds, and a different gated portal per source. StayingAPI returns live hotel search, availability, and cross-OTA price in one schema — the very same one you use for Airbnb, Booking.com, Vrbo, and Google Hotels.
@@ -49,7 +51,7 @@ Full machine contract: [openapi.json](https://api.stayingapi.com/openapi.json). 
 
 ## What you can build
 
-- **Cross-OTA rate shopping & meta-search** — Pull one hotel’s price across Google, Booking, and Expedia in a single call, with computed lowest and median — the engine behind a rate-shopping or meta-search app.
+- **Cross-OTA rate shopping & meta-search** — Pull one hotel’s price across the OTAs Google Hotels lists for it in a single call, with computed lowest and median. Those offers can include Booking.com and [Expedia prices](https://stayingapi.com/expedia-api). This is the engine behind a rate-shopping or meta-search app.
 - **Hotelier competitive-rate monitoring** — Track a property’s nightly rate against its real competitive set — including nearby short-term rentals — in one normalized feed instead of three integrations.
 - **Travel-planning agents** — Give your AI agent a dependable hotel tool: “4-star near Šibenik, July 13–20, 2 adults + 2 kids, pool and spa” → real, normalized results via the native MCP server.
 - **Market-rate intelligence** — Benchmark hotel and STR rates across a market and date range; feed dashboards and pricing models with live data, not last quarter’s analytics.
